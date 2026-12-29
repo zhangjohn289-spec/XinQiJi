@@ -1,0 +1,153 @@
+[
+  {
+    "id": "brush",
+    "title": "丑奴儿·书博山道中壁",
+    "foreign": [
+      "Inscription sur un mur, en chemin vers le mont Bo"
+    ],
+    "lang": "fr",
+    "lines": [
+      [
+        "少年不识愁滋味，",
+        "Dans ma jeunesse, j’ignorais le goût du chagrin."
+      ],
+      [
+        "爱上层楼。",
+        "J’aimais monter en haut des tours."
+      ],
+      [
+        "爱上层楼，",
+        "J’aimais monter en haut des tours."
+      ],
+      [
+        "为赋新词强说愁。",
+        "Et, pour composer un poème nouveau, je feignais le chagrin."
+      ],
+      [
+        "而今识尽愁滋味，",
+        "Maintenant, j’ai connu toute l’amertume du chagrin."
+      ],
+      [
+        "欲说还休。",
+        "Je voudrais parler, mais je me tais."
+      ],
+      [
+        "欲说还休，",
+        "Je voudrais parler, mais je me tais."
+      ],
+      [
+        "却道天凉好个秋。",
+        "Et je dis seulement : « Il fait frais… Quel bel automne ! »"
+      ]
+    ]
+  },
+  {
+    "id": "sword",
+    "title": "破阵子·为陈同甫赋壮词以寄之",
+    "foreign": [
+      "Breaking the Battle Lines",
+      "Heroic Verses Dedicated to Chen Tongfu"
+    ],
+    "lang": "en",
+    "lines": [
+      [
+        "醉里挑灯看剑，",
+        "In drunkenness, I raise the lamp to gaze upon my sword;"
+      ],
+      [
+        "梦回吹角连营。",
+        "In dreams, the horns resound through camps once more."
+      ],
+      [
+        "八百里分麾下炙，",
+        "Roasted beef is shared among the troops,"
+      ],
+      [
+        "五十弦翻塞外声。",
+        "And strings resound with melodies of the frontier."
+      ],
+      [
+        "沙场秋点兵。",
+        "On an autumn battlefield, the soldiers stand assembled."
+      ],
+      [
+        "马作的卢飞快，",
+        "My steed flies swiftly as the legendary Dilu;"
+      ],
+      [
+        "弓如霹雳弦惊。",
+        "The bowstrings thunder like a bolt from heaven."
+      ],
+      [
+        "了却君王天下事，",
+        "To fulfil my sovereign’s great ambition,"
+      ],
+      [
+        "赢得生前身后名。",
+        "And win renown in life and beyond death—"
+      ],
+      [
+        "可怜白发生！",
+        "Alas, my hair has turned to white!"
+      ]
+    ]
+  },
+  {
+    "id": "lantern",
+    "title": "青玉案·元夕",
+    "foreign": [
+      "La nuit de la fête des lanternes"
+    ],
+    "lang": "fr",
+    "lines": [
+      [
+        "东风夜放花千树，",
+        "Le vent d’est fait éclore mille arbres en fleurs,"
+      ],
+      [
+        "更吹落、星如雨。",
+        "Et disperse les étoiles comme une pluie."
+      ],
+      [
+        "宝马雕车香满路。",
+        "De magnifiques chevaux et des carrosses sculptés emplissent les rues de parfums."
+      ],
+      [
+        "凤箫声动，",
+        "Les flûtes du phénix résonnent,"
+      ],
+      [
+        "玉壶光转，",
+        "La lumière de la lune tourne lentement,"
+      ],
+      [
+        "一夜鱼龙舞。",
+        "Et poissons et dragons dansent toute la nuit."
+      ],
+      [
+        "蛾儿雪柳黄金缕，",
+        "Parures en forme de papillons, saules de neige et fils d’or,"
+      ],
+      [
+        "笑语盈盈暗香去。",
+        "Des rires légers s’éloignent, laissant un parfum subtil."
+      ],
+      [
+        "众里寻他千百度。",
+        "Dans la foule, je cherche cet être mille et mille fois."
+      ],
+      [
+        "蓦然回首，",
+        "Soudain, je me retourne…"
+      ],
+      [
+        "那人却在，",
+        "Et voilà l’être que je cherchais,"
+      ],
+      [
+        "灯火阑珊处。",
+        "Là où pâlissent les lumières des lanternes."
+      ]
+    ]
+  }
+]

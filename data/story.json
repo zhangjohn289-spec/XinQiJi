@@ -1,0 +1,331 @@
+{
+  "brush": [
+    {
+      "node": "A1",
+      "image": 0,
+      "content": [
+        0,
+        2,
+        0
+      ],
+      "action": "climb",
+      "axis": "u",
+      "anchor": [
+        0.45,
+        0.44
+      ],
+      "ms": 1300
+    },
+    {
+      "node": "A2",
+      "image": 1,
+      "content": [
+        2,
+        4,
+        1
+      ],
+      "action": "pivot",
+      "speech": "a2",
+      "axis": "l",
+      "anchor": [
+        0.6,
+        0.36
+      ],
+      "ms": 2120
+    },
+    {
+      "node": "A3",
+      "image": 2,
+      "content": [
+        4,
+        6,
+        2
+      ],
+      "action": "leaf",
+      "axis": "l",
+      "anchor": [
+        0.805,
+        0.31
+      ],
+      "ms": 1400
+    },
+    {
+      "node": "A5",
+      "image": 3,
+      "content": [
+        6,
+        8,
+        3
+      ],
+      "action": "finish",
+      "speech": "a4"
+    }
+  ],
+  "sword": [
+    {
+      "node": "B1",
+      "image": 4,
+      "content": [
+        0,
+        1,
+        0
+      ],
+      "action": "lamp",
+      "axis": "u",
+      "anchor": [
+        0.225,
+        0.36
+      ],
+      "ms": 1200
+    },
+    {
+      "node": "B2",
+      "image": 5,
+      "content": [
+        1,
+        2,
+        1
+      ],
+      "action": "tent",
+      "axis": "l",
+      "anchor": [
+        0.71,
+        0.4
+      ],
+      "ms": 1600
+    },
+    {
+      "node": "B3",
+      "image": 6,
+      "content": [
+        2,
+        4,
+        2
+      ],
+      "action": "banner",
+      "axis": "l",
+      "anchor": [
+        0.76,
+        0.35
+      ],
+      "ms": 1640
+    },
+    {
+      "node": "B4",
+      "image": 7,
+      "content": [
+        4,
+        5,
+        3
+      ],
+      "action": "ride",
+      "speech": "b4",
+      "axis": "u",
+      "anchor": [
+        0.52,
+        0.38
+      ],
+      "ms": 1340
+    },
+    {
+      "node": "B5",
+      "image": 8,
+      "content": [
+        5,
+        7,
+        4
+      ],
+      "action": "gallop",
+      "axis": "u",
+      "anchor": [
+        0.68,
+        0.43
+      ],
+      "ms": 980
+    },
+    {
+      "node": "B5",
+      "image": 8,
+      "content": [
+        7,
+        9,
+        5
+      ],
+      "action": "spur",
+      "axis": "u",
+      "anchor": [
+        0.53,
+        0.38
+      ],
+      "ms": 1560
+    },
+    {
+      "node": "B6",
+      "image": 10,
+      "content": null,
+      "action": "down",
+      "axis": "d",
+      "anchor": [
+        0.28,
+        0.45
+      ],
+      "ms": 1160
+    },
+    {
+      "node": "B7",
+      "image": 11,
+      "content": [
+        9,
+        10,
+        6
+      ],
+      "action": "finish"
+    }
+  ],
+  "lantern": [
+    {
+      "node": "C1",
+      "image": 12,
+      "content": [
+        0,
+        2,
+        0
+      ],
+      "action": "sky",
+      "axis": "d",
+      "anchor": [
+        0.56,
+        0.38
+      ],
+      "ms": 1480
+    },
+    {
+      "node": "C2",
+      "image": 13,
+      "content": [
+        2,
+        3,
+        1
+      ],
+      "action": "dragon",
+      "axis": "l",
+      "anchor": [
+        0.75,
+        0.27
+      ],
+      "ms": 1060
+    },
+    {
+      "node": "C2",
+      "image": 13,
+      "content": [
+        3,
+        6,
+        2
+      ],
+      "action": "crowd",
+      "axis": "l",
+      "anchor": [
+        0.6,
+        0.4
+      ],
+      "ms": 1120
+    },
+    {
+      "node": "C3",
+      "image": 14,
+      "content": [
+        6,
+        8,
+        3
+      ],
+      "action": "search",
+      "axis": "l",
+      "anchor": [
+        0.67,
+        0.44
+      ],
+      "ms": 1300
+    },
+    {
+      "node": "C4",
+      "image": 15,
+      "content": [
+        8,
+        9,
+        4
+      ],
+      "action": "seek",
+      "axis": "h",
+      "anchor": [
+        0,
+        0
+      ],
+      "ms": 1400
+    },
+    {
+      "node": "C5",
+      "image": 18,
+      "content": null,
+      "action": "turn",
+      "axis": "r",
+      "anchor": [
+        0.34,
+        0.41
+      ],
+      "ms": 1600
+    },
+    {
+      "node": "C6",
+      "image": 19,
+      "content": [
+        9,
+        12,
+        5
+      ],
+      "action": "finish"
+    }
+  ],
+  "ending": [
+    {
+      "node": "E1",
+      "image": 20,
+      "action": "cross",
+      "axis": "l",
+      "anchor": [
+        0.65,
+        0.43
+      ],
+      "ms": 2660
+    },
+    {
+      "node": "E2",
+      "image": 21,
+      "content": null,
+      "action": "final",
+      "axis": "r",
+      "anchor": [
+        0.34,
+        0.38
+      ],
+      "ms": 1800
+    },
+    {
+      "node": "E3",
+      "image": 22,
+      "action": "book",
+      "axis": "d",
+      "anchor": [
+        0.53,
+        0.5
+      ],
+      "ms": 1340
+    },
+    {
+      "node": "E4",
+      "image": 23,
+      "content": "end",
+      "action": "back"
+    }
+  ]
+}
